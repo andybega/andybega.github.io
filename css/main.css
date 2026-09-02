@@ -1,16 +1,70 @@
+/* ==========================================================================
+   Design tokens
+   ========================================================================== */
+
 :root {
-  /* Set sans-serif & mono fonts */
-  --sans-font: -apple-system, BlinkMacSystemFont, "Avenir Next", Avenir,
+  /* Typeface stacks. Both are system fonts, so neither costs a request. */
+  --font-sans: -apple-system, BlinkMacSystemFont, "Avenir Next", Avenir,
     "Nimbus Sans L", Roboto, "Noto Sans", "Segoe UI", Arial, Helvetica,
     "Helvetica Neue", sans-serif;
+  --font-serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia,
+    serif;
+
+  /* Body copy bundle. Charter has a smaller optical size and a different
+     rhythm than the sans stack, so the family, leading and size switch
+     together. The head partial redefines all three when params.bodyFont
+     is "serif"; anything else leaves these sans defaults in place. */
+  --font-body: var(--font-sans);
+  --line-height-body: 1.65;
+  --font-size-body: 1.05rem;
+
+  /* One line of body copy, in px. Anything that has to align to the text
+     grid sizes off this. Derived rather than hard-coded, so it follows
+     the bodyFont setting through the head partial's override. */
+  --line: calc(var(--font-size-body) * var(--line-height-body));
+
+  /* Colour */
+  --bg: #fefefe;
+  --ink: #444444;
+  --ink-strong: #000000;
+  --ink-muted: #6b6b6b;
+  --accent: #0f5257;
+  --rule: #dddddd;
+
+  /* Component colour, derived from the palette above */
+  --code-bg: #f9f9f9;
+  --code-border: #dddddd;
+  --code-shadow: #eeeeee;
+  --quote-rule: #999999;
+  --quote-ink: #222222;
 }
 
-/* Basic layout */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #16191c;
+    --ink: #d5d2cd;
+    --ink-strong: #f2f0ed;
+    --ink-muted: #9aa0a6;
+    --accent: #63b3ac;
+    --rule: #33383d;
+
+    --code-bg: #1e2226;
+    --code-border: #33383d;
+    --code-shadow: transparent;
+    --quote-rule: #55595e;
+    --quote-ink: #cfcdc9;
+  }
+}
+
+
+/* ==========================================================================
+   Basic layout
+   ========================================================================== */
 
 body {
-  background-color: #fefefefe;
-  color: #444444;
-  font-family: var(--sans-font);  
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
   padding: 0;
   margin: 0;
   min-height: 100vh;
@@ -19,22 +73,40 @@ body {
 header {
   padding: 0ch;
   width: 100%;
-  background-color: #fefefe;
-  /* Border that extends all the way across the screen */
-  /* border-bottom: 2px solid black; */
-  /* 1px solid #dddddd */
+  background-color: var(--bg);
 }
 
 main {
   max-width: 60ch;
-  padding: 1ch 2ch 1ch 2ch;
+  padding: 3rem 2ch 1ch 2ch;
   margin: auto;
-  line-height: 1.5em;
+  font-family: var(--font-body);
+  font-size: var(--font-size-body);
+  line-height: var(--line-height-body);
+}
+
+/* Only body copy follows the bodyFont setting; headings stay on the sans
+   stack in both modes, as do the nav and footer, which sit outside main
+   and inherit it from body. */
+main h1,
+main h2,
+main h3,
+main h4,
+main h5,
+main h6 {
+  font-family: var(--font-sans);
+}
+
+/* main has top padding, so a first child's top margin does not collapse
+   through it and would otherwise add to the header gap. Zero it so the
+   gap is the 3rem above and nothing more, whether the page opens with a
+   heading (single, list) or a paragraph (home). */
+main > :first-child:not(.portrait),
+main > * > :first-child:not(.portrait) {
+  margin-top: 0;
 }
 
 footer {
-  /*background-color: #666666;
-  color: white;*/
   padding: 0ch;
   width: 100%;
   position: sticky;
@@ -43,20 +115,72 @@ footer {
 
 .footer-container {
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
   margin: auto;
   padding: 1ch 2ch 2ch 2ch;
   max-width: 60ch;
-  border-top: 2px solid #444444;
+  border-top: 1px solid var(--rule);
 }
 
-/*
-footer a {
-  color: white;
+/* Quieter than the top nav, with line-height loose enough that the links
+   stay comfortably tappable when they wrap on a phone. */
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 1.5ch;
+  line-height: 2.4;
 }
-/*
 
-/* Header/nav style */
+.footer-nav a {
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+.footer-meta {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 1.5ch;
+  margin-top: 0.5em;
+  color: var(--ink-muted);
+  font-size: 0.85rem;
+  line-height: 1.9;
+}
+
+
+/* ==========================================================================
+   Links
+   ========================================================================== */
+
+a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+/* Visited links are deliberately identical to unvisited ones. */
+a:visited {
+  color: var(--ink);
+  text-decoration-color: var(--accent);
+}
+
+a:hover {
+  color: var(--accent);
+  text-decoration-thickness: 2px;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+
+/* ==========================================================================
+   Header / nav
+   ========================================================================== */
+
 .header-container {
   display: flex;
   justify-content: space-between;
@@ -64,21 +188,25 @@ footer a {
   margin: auto;
   padding: 1ch 2ch 0.5ch 2ch;
   max-width: 60ch;
-  border-bottom: 2px solid #444444;
+  border-bottom: 1px solid var(--rule);
 }
+
 header a.title {
   text-decoration: none;
   margin: 0;
-  color: black;
+  color: var(--ink-strong);
 }
+
 header h1 {
-  margin: 0.25em 0.25em 0.15em 0; 
+  margin: 0.25em 0.25em 0.15em 0;
 }
+
 header div.title-container {
-  margin: 0.25em 0.25em 0.25em 0; 
+  margin: 0.25em 0.25em 0.25em 0;
 }
+
 header p {
-  color: darkgray;
+  color: var(--ink-muted);
   margin: 0;
 }
 
@@ -91,22 +219,61 @@ nav {
 nav a {
   margin-left: 2px;
   margin-right: 2px;
+  color: var(--ink-muted);
+  font-size: 0.95rem;
+  text-decoration: none;
 }
 
-/* Otherwise in small screens the group of Nav items will have a gap to left 
+/* Otherwise in small screens the group of Nav items will have a gap to left
 page limit */
 nav a:first-child {
   margin-left: 0;
 }
+
 nav a:hover {
-  color: black;
+  color: var(--ink-strong);
 }
-nav a:active {
-  color: black;
+
+/* Current page, set via aria-current in the nav-links partial */
+nav a[aria-current] {
+  color: var(--ink-strong);
+  font-weight: 600;
 }
 
 
-/* Table style */
+/* ==========================================================================
+   Typography
+   ========================================================================== */
+
+h1 {
+  font-size: 1.75em;
+}
+
+/* A heading belongs to the content that follows it, so it gets more room
+   above than below. Kept at element specificity (0,0,1) so the
+   first-child margin reset above still wins for a heading that opens the
+   page. */
+h2 {
+  margin-top: 3.25rem;
+  margin-bottom: 0.8rem;
+}
+
+h3 {
+  margin-top: 2.25rem;
+  margin-bottom: 0.6rem;
+}
+
+blockquote {
+  border-left: 1px solid var(--quote-rule);
+  color: var(--quote-ink);
+  padding-left: 20px;
+  font-style: italic;
+}
+
+
+/* ==========================================================================
+   Tables
+   ========================================================================== */
 
 table {
   border-collapse: collapse;
@@ -123,7 +290,7 @@ table th {
 }
 
 table tr {
-  border-bottom: 1px Gray dotted
+  border-bottom: 1px dotted var(--quote-rule);
 }
 
 #postable td {
@@ -135,7 +302,9 @@ table tr {
 }
 
 
-/* Figure/images */
+/* ==========================================================================
+   Figures / images
+   ========================================================================== */
 
 img {
   display: block;
@@ -145,6 +314,28 @@ img {
 
 figure {
   margin: 1em 0 1em 0;
+}
+
+/* Home page portrait, sized to the text grid at five lines square.
+   Square corners are the img default; stated here so the intent is
+   explicit. The border keeps the pale top-left corner of the photo from
+   dissolving into the page. */
+.portrait {
+  float: left;
+  width: calc(5 * var(--line));
+  height: calc(5 * var(--line));
+  object-fit: cover;
+  border: 1px solid var(--rule);
+  border-radius: 0;
+  /* A float aligns to the top of the line box, not to the cap height of
+     the first line, so drop it by the half-leading to sit on the grid. */
+  margin: calc((var(--line) - var(--font-size-body)) / 2) 1.25rem 1rem 0;
+}
+
+/* The float sits at the top of the article, so the intro paragraph must
+   not push its own first line below the portrait. */
+.portrait + p {
+  margin-top: 0;
 }
 
 figcaption {
@@ -165,30 +356,31 @@ figcaption p {
 }
 
 
-h1 {
-  font-size: 1.75em;
-}
+/* ==========================================================================
+   Code blocks
+   ========================================================================== */
 
-blockquote {
-  border-left: 1px solid #999;
-  color: #222;
-  padding-left: 20px;
-  font-style: italic;
-}
-
-/* Code blocks */
 pre {
-  border: 1px solid #ddd;
-  box-shadow: 5px 5px 5px #eee;
+  border: 1px solid var(--code-border);
+  box-shadow: 5px 5px 5px var(--code-shadow);
   padding: 1em;
   overflow-x: auto;
-  background: #f9f9f9;
+  background: var(--code-bg);
 }
-code { background: #f9f9f9; }
-pre code { background: none; }
+
+code {
+  background: var(--code-bg);
+}
+
+pre code {
+  background: none;
+}
 
 
-/* blog posts */
+/* ==========================================================================
+   Blog posts
+   ========================================================================== */
+
 ul.blog-posts {
   list-style-type: none;
   padding: unset;
@@ -202,6 +394,24 @@ ul.blog-posts li span {
   flex: 0 0 130px;
 }
 
-ul.blog-posts li a:visited {
-  color: #8b6fcb;
+
+/* ==========================================================================
+   Small screens
+   ========================================================================== */
+
+@media (max-width: 40rem) {
+  main {
+    padding-top: 2rem;
+  }
+
+  /* Stack the portrait above the intro rather than floating it. With the
+     whole column to itself it scales with the column instead of being
+     pinned to the text grid, which only matters next to a float. */
+  .portrait {
+    float: none;
+    width: 40%;
+    height: auto;
+    aspect-ratio: 1;
+    margin: 0 0 1rem 0;
+  }
 }

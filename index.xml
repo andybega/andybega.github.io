@@ -365,5 +365,12 @@
       <guid>https://andybeger.com/research/</guid>
       <description>Google Scholar profile&#xA;ORCiD profile&#xA;Papers, conferences, pre-prints, etc. * = not peer-reviewed&#xA;* Andrew Halterman, Philip A. Schrodt, Andreas Beger, Benjamin E. Bagozzi, and Grace I. Scarborough. 2023. &amp;ldquo;Creating Custom Event Data Without Dictionaries: A Bag-of-Tricks&amp;rdquo;. arXiv.&#xA;* Andrew Halterman, Benjamin E. Bagozzi, Andreas Beger, Philip A. Schrodt, and Grace I. Scarborough. 2023. &amp;ldquo;PLOVER and POLECAT: A New Political Event Ontology and Dataset&amp;rdquo;. SocArXiv.&#xA;Daniel M. Benjamin, Fred Morstatter, Ali E.</description>
     </item>
+    <item>
+      <title>Work</title>
+      <link>https://andybeger.com/work/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://andybeger.com/work/</guid>
+      <description>Tools &amp;amp; data POLECAT event data: Some resources for the POLECAT event data, which is available at https://dataverse.harvard.edu/dataverse/POLECAT.&#xA;CAMEO Event Type Ontology: A web version of the CAMEO event types ontology, from the official PDF codebook on Phil Schrodt&amp;rsquo;s website.&#xA;et1000: the 1,000 most common Estonian words: Estonian is a somewhat boutique language. At the time I did this, you couldn&amp;rsquo;t find a list of the most commonly used Estonian words online, so I made this.</description>
+    </item>
   </channel>
 </rss>
