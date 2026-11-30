@@ -410,12 +410,84 @@ ul.blog-posts li span {
 
 
 /* ==========================================================================
+   Publication lists
+   ========================================================================== */
+
+/* Bibliography style: the year sits out in the gutter and the rest of the
+   entry hangs off it, so the list can be scanned by date. No bullet, since
+   each entry is already its own block and the dot only roughens the left
+   edge of the entries that wrap. Applied with a trailing {.pubs} block
+   attribute on the list in the markdown. */
+.pubs {
+  list-style: none;
+  margin-left: 0;
+  padding-left: 0;
+}
+
+/* The hang itself. text-indent inherits, so the entry's first block picks
+   it up and pulls the year back into the gutter. */
+.pubs li {
+  padding-left: 6ch;
+  text-indent: -6ch;
+}
+
+/* Spacing is all that separates one entry from the next, so the gap
+   between entries has to beat the gap between an entry and its own
+   annotation. Zero the default paragraph margins and set both explicitly. */
+.pubs li > * {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+/* Every block after the first in the same entry: back to the content edge,
+   and closer to the line above it than the next entry will be. */
+.pubs li > * + * {
+  margin-top: 0.5em;
+  text-indent: 0;
+}
+
+.pubs li + li {
+  margin-top: 1.25em;
+}
+
+/* The resource row under an entry, marked {.links} in the markdown. It is
+   a paragraph rather than a line break only so it can be selected; the
+   top margin is zeroed so it still sits on the next line, exactly where
+   the break used to put it. */
+.pubs .links {
+  margin-top: 0;
+}
+
+/* One step back in colour, so the row reads as an appendix to the
+   citation rather than part of it. Size and position are unchanged. The
+   links inside carry their own colour, so they have to be named, and
+   hover restated to win against them. The accent underline is untouched,
+   and is what still marks them as links at this weight. */
+.pubs .links,
+.pubs .links a,
+.pubs .links a:visited {
+  color: var(--ink-muted);
+}
+
+.pubs .links a:hover {
+  color: var(--accent);
+}
+
+/* ==========================================================================
    Small screens
    ========================================================================== */
 
 @media (max-width: 40rem) {
   main {
     padding-top: 2rem;
+  }
+
+  /* The hanging indent costs about a fifth of the column at phone widths,
+     where the entries already wrap several times over. Set them flush left
+     and let the gap between entries do the separating instead. */
+  .pubs li {
+    padding-left: 0;
+    text-indent: 0;
   }
 
   /* Stack the portrait above the intro rather than floating it. With the
