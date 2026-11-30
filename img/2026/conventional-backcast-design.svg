@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 487" role="img" aria-labelledby="t d" font-family="'IBM Plex Sans', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">Conventional backcasting design</title>
+<desc id="d">Every backcast origin is the latest release, v16, truncated at the origin year, and every backcast is scored against v16. The held-out years are already in v16, in revised form. The operational forecast from v16 will still be scored by v18.</desc>
+<defs>
+<linearGradient id="fade-operational" gradientUnits="userSpaceOnUse" x1="15" x2="60" y1="0" y2="0"><stop offset="0" stop-color="#71164B" stop-opacity="0"/><stop offset="1" stop-color="#71164B" stop-opacity="1"/></linearGradient>
+<marker id="arr-operational" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#71164B"/></marker>
+<linearGradient id="fade-unscorable" gradientUnits="userSpaceOnUse" x1="15" x2="60" y1="0" y2="0"><stop offset="0" stop-color="#DDE1E6" stop-opacity="0"/><stop offset="1" stop-color="#DDE1E6" stop-opacity="1"/></linearGradient>
+<marker id="arr-unscorable" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#BFC5CC"/></marker>
+<linearGradient id="fade-evaluation" gradientUnits="userSpaceOnUse" x1="15" x2="60" y1="0" y2="0"><stop offset="0" stop-color="#5B626C" stop-opacity="0"/><stop offset="1" stop-color="#5B626C" stop-opacity="1"/></linearGradient>
+<marker id="arr-evaluation" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B626C"/></marker>
+</defs>
+<rect x="704.8181818181818" y="55" width="140.18181818181824" height="410" fill="#8E959E" fill-opacity="0.09"/>
+<line x1="704.8181818181818" x2="704.8181818181818" y1="55" y2="465" stroke="#8E959E" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="775" y="480" font-size="11.5" fill="#8E959E" text-anchor="middle">not yet observed</text>
+<text x="64.0" y="44" font-size="13" fill="#8E959E" text-anchor="middle">2016</text>
+<text x="131.5" y="44" font-size="13" fill="#8E959E" text-anchor="middle">2017</text>
+<text x="198.9" y="44" font-size="13" fill="#8E959E" text-anchor="middle">2018</text>
+<text x="266.4" y="44" font-size="13" fill="#8E959E" text-anchor="middle">2019</text>
+<text x="333.8" y="44" font-size="13" fill="#8E959E" text-anchor="middle">2020</text>
+<text x="401.3" y="44" font-size="13" fill="#8E959E" text-anchor="middle">2021</text>
+<text x="468.7" y="44" font-size="13" fill="#8E959E" text-anchor="middle">2022</text>
+<text x="536.2" y="44" font-size="13" fill="#8E959E" text-anchor="middle">2023</text>
+<text x="603.6" y="44" font-size="13" fill="#8E959E" text-anchor="middle">2024</text>
+<text x="671.1" y="44" font-size="13" fill="#8E959E" text-anchor="middle">2025</text>
+<text x="738.5" y="44" font-size="13" fill="#8E959E" text-anchor="middle">2026</text>
+<text x="806.0" y="44" font-size="13" fill="#8E959E" text-anchor="middle">2027</text>
+<text x="27" y="72" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#6B727C">OPERATIONAL FORECAST</text>
+<text x="27" y="126" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#6B727C">NOT YET SCORABLE</text>
+<text x="27" y="183" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#6B727C">BACKCAST TRANCHES · ALL CUT FROM v16</text>
+<rect x="15" y="80.5" width="684.1" height="23" rx="2.5" fill="url(#fade-operational)"/>
+<text x="689.1" y="97" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="end">v16</text>
+<line x1="705.1" x2="772.0" y1="92" y2="92" stroke="#71164B" stroke-width="1.3" marker-end="url(#arr-operational)"/>
+<rect x="778.0" y="80.5" width="56" height="23" rx="2.5" fill="none" stroke="#71164B" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="806.0" y="97" font-size="14" font-weight="700" fill="#71164B" text-anchor="middle">v18</text>
+<text x="715.1" y="114" font-size="11.5" fill="#71164B" fill-opacity="0.75">2-year forecast</text>
+<rect x="15" y="134.5" width="616.6" height="23" rx="2.5" fill="url(#fade-unscorable)"/>
+<rect x="631.6" y="134.5" width="67.5" height="23" rx="2.5" fill="#DDE1E6" fill-opacity="0.16"/>
+<text x="621.6" y="151" font-size="14" font-weight="700" fill="#767E88" text-anchor="end">v16</text>
+<line x1="637.6" x2="704.5" y1="146" y2="146" stroke="#BFC5CC" stroke-width="1.3" marker-end="url(#arr-unscorable)"/>
+<rect x="710.5" y="134.5" width="56" height="23" rx="2.5" fill="none" stroke="#B2B9C1" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="738.5" y="151" font-size="14" font-weight="700" fill="#8E959E" text-anchor="middle">v17</text>
+<rect x="15" y="192.5" width="549.2" height="23" rx="2.5" fill="url(#fade-evaluation)"/>
+<rect x="564.2" y="192.5" width="134.9" height="23" rx="2.5" fill="#5B626C" fill-opacity="0.16"/>
+<text x="554.2" y="209" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="end">v16</text>
+<line x1="570.2" x2="637.1" y1="204" y2="204" stroke="#5B626C" stroke-width="1.3" marker-end="url(#arr-evaluation)"/>
+<rect x="643.1" y="192.5" width="56" height="23" rx="2.5" fill="#FFFFFF" stroke="#5B626C" stroke-width="1.3"/>
+<text x="671.1" y="209" font-size="14" font-weight="700" fill="#5B626C" text-anchor="middle">v16</text>
+<rect x="15" y="227.5" width="481.7" height="23" rx="2.5" fill="url(#fade-evaluation)"/>
+<rect x="496.7" y="227.5" width="202.4" height="23" rx="2.5" fill="#5B626C" fill-opacity="0.16"/>
+<text x="486.7" y="244" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="end">v16</text>
+<line x1="502.7" x2="569.6" y1="239" y2="239" stroke="#5B626C" stroke-width="1.3" marker-end="url(#arr-evaluation)"/>
+<rect x="575.6" y="227.5" width="56" height="23" rx="2.5" fill="#FFFFFF" stroke="#5B626C" stroke-width="1.3"/>
+<text x="603.6" y="244" font-size="14" font-weight="700" fill="#5B626C" text-anchor="middle">v16</text>
+<rect x="15" y="262.5" width="414.3" height="23" rx="2.5" fill="url(#fade-evaluation)"/>
+<rect x="429.3" y="262.5" width="269.8" height="23" rx="2.5" fill="#5B626C" fill-opacity="0.16"/>
+<text x="419.3" y="279" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="end">v16</text>
+<line x1="435.3" x2="502.2" y1="274" y2="274" stroke="#5B626C" stroke-width="1.3" marker-end="url(#arr-evaluation)"/>
+<rect x="508.2" y="262.5" width="56" height="23" rx="2.5" fill="#FFFFFF" stroke="#5B626C" stroke-width="1.3"/>
+<text x="536.2" y="279" font-size="14" font-weight="700" fill="#5B626C" text-anchor="middle">v16</text>
+<rect x="15" y="297.5" width="346.8" height="23" rx="2.5" fill="url(#fade-evaluation)"/>
+<rect x="361.8" y="297.5" width="337.3" height="23" rx="2.5" fill="#5B626C" fill-opacity="0.16"/>
+<text x="351.8" y="314" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="end">v16</text>
+<line x1="367.8" x2="434.7" y1="309" y2="309" stroke="#5B626C" stroke-width="1.3" marker-end="url(#arr-evaluation)"/>
+<rect x="440.7" y="297.5" width="56" height="23" rx="2.5" fill="#FFFFFF" stroke="#5B626C" stroke-width="1.3"/>
+<text x="468.7" y="314" font-size="14" font-weight="700" fill="#5B626C" text-anchor="middle">v16</text>
+<rect x="15" y="332.5" width="279.4" height="23" rx="2.5" fill="url(#fade-evaluation)"/>
+<rect x="294.4" y="332.5" width="404.7" height="23" rx="2.5" fill="#5B626C" fill-opacity="0.16"/>
+<text x="284.4" y="349" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="end">v16</text>
+<line x1="300.4" x2="367.3" y1="344" y2="344" stroke="#5B626C" stroke-width="1.3" marker-end="url(#arr-evaluation)"/>
+<rect x="373.3" y="332.5" width="56" height="23" rx="2.5" fill="#FFFFFF" stroke="#5B626C" stroke-width="1.3"/>
+<text x="401.3" y="349" font-size="14" font-weight="700" fill="#5B626C" text-anchor="middle">v16</text>
+<rect x="15" y="367.5" width="211.9" height="23" rx="2.5" fill="url(#fade-evaluation)"/>
+<rect x="226.9" y="367.5" width="472.2" height="23" rx="2.5" fill="#5B626C" fill-opacity="0.16"/>
+<text x="216.9" y="384" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="end">v16</text>
+<line x1="232.9" x2="299.8" y1="379" y2="379" stroke="#5B626C" stroke-width="1.3" marker-end="url(#arr-evaluation)"/>
+<rect x="305.8" y="367.5" width="56" height="23" rx="2.5" fill="#FFFFFF" stroke="#5B626C" stroke-width="1.3"/>
+<text x="333.8" y="384" font-size="14" font-weight="700" fill="#5B626C" text-anchor="middle">v16</text>
+<rect x="15" y="402.5" width="144.5" height="23" rx="2.5" fill="url(#fade-evaluation)"/>
+<rect x="159.5" y="402.5" width="539.6" height="23" rx="2.5" fill="#5B626C" fill-opacity="0.16"/>
+<text x="149.5" y="419" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="end">v16</text>
+<line x1="165.5" x2="232.4" y1="414" y2="414" stroke="#5B626C" stroke-width="1.3" marker-end="url(#arr-evaluation)"/>
+<rect x="238.4" y="402.5" width="56" height="23" rx="2.5" fill="#FFFFFF" stroke="#5B626C" stroke-width="1.3"/>
+<text x="266.4" y="419" font-size="14" font-weight="700" fill="#5B626C" text-anchor="middle">v16</text>
+<circle cx="31" cy="440" r="1.6" fill="#6B727C"/>
+<circle cx="31" cy="448" r="1.6" fill="#6B727C"/>
+<circle cx="31" cy="456" r="1.6" fill="#6B727C"/>
+<text x="42" y="452" font-size="12" font-style="italic" fill="#6B727C">and so on, one origin per year back toward the start of the series</text>
+<text x="306.4" y="418" font-size="11.5" fill="#6B727C">held out, but already revised in v16</text>
+</svg>

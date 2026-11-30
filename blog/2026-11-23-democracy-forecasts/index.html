@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MSM78VP45T"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-MSM78VP45T');
+</script>
+
+
+<title>Forecasting democracy, three talks later | Andreas Beger</title>
+<meta property="og:title" content="Forecasting democracy, three talks later - Andreas Beger">
+
+
+
+
+
+<meta property="description" content="How our V-Dem democracy forecasting project changed across three talks this year, and what we learned about forecasting when the historical data keeps getting revised.">
+
+
+
+
+<link href='https://andybeger.com/favicon.ico' rel='icon' type='image/x-icon'/>
+
+
+<link rel="stylesheet" type="text/css" href="/css/main.css">
+</head>
+    <body>
+        <header><div class="header-container">
+  <div class="title-container">
+    <a href="/" class="title">
+      <h1>Andreas Beger</h1>
+    </a>
+    <p>Data science, computational social science, geopolitical risk</p>
+  </div>
+  <nav aria-label="Main"><a href="/">Home</a><a href="/work/">Work</a><a href="/research/">Research</a>
+<a href="/blog/" aria-current="true">Blog</a>
+
+  </nav>
+</div>
+</header>
+        <main>
+    <article>
+        <h1>Forecasting democracy, three talks later</h1>
+        
+        <p>
+          <i>
+            <time datetime='2026-11-23' pubdate>
+              23 November 2026
+            </time>
+          </i>
+          <br/>
+          <i>Tags: 
+            
+          </i>
+        </p>
+        
+        <content>
+          <p>Several years ago, before Covid, I worked on a democracy forecasting project with <a href="https://www.linkedin.com/in/rick-morgan2">Rick Morgan</a> and V-Dem.<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup> This year we revived it, with talks at MPSA in Chicago in April, at the University of Notre Dame after that, and at the AIM4D conference at Notre Dame in October. This post describes how the project changed after we revived it (the goal is still forecasting democracy levels worldwide), as framing for the talk slides themselves (all google slides):</p>
+<ul>
+<li><a href="https://docs.google.com/presentation/d/14MaCStP29Mz54hLqYliziSYqD9Olp-d_2UbIM0juntQ/edit?usp=sharing">MPSA 2026 in Chicago</a></li>
+<li><a href="https://docs.google.com/presentation/d/18PCaDDafmGclrbpkNYYpFLXfTvl164Pjobybuf7U7io/edit?usp=sharing">Talk in April 2026 at the University of Notre Dame</a></li>
+<li><a href="https://docs.google.com/presentation/d/15J_VZvz37ZcKb8QfcEnP1dcSinp_pfXseV8I78yDEBg/">AIM4D conference at ND</a></li>
+</ul>
+<h2 id="the-beginning">The Beginning</h2>
+<p>Back in 2018, Rick was a postdoc at the V-Dem Institute at the University of Gothenburg, and I was (and still am) a consultant working in this space out of nearby Tallinn, Estonia. We worked on two projects at that time.</p>
+<p>The first one, Predicting Adverse Regime Transitions (PART), forecast the risk (probability) of moving downwards in V-Dem&rsquo;s Regimes of the World (RoW) index. The categorical RoW index has four values: liberal democracy, electoral democracy, electoral autocracy, and closed autocracy. We forecast the risk that over the next two years a country would move down from whatever category it had in the latest version of V-Dem at the time, e.g. the US moving from liberal democracy to something less than that, or Serbia from electoral autocracy to closed autocracy (the only category below it). If you are curious for more details, we had a <a href="https://v-dem.net/vforecast_dash">dashboard</a> and a <a href="https://www.v-dem.net/media/publications/v-dem_working_paper_2019_89.pdf">V-Dem working paper</a>.</p>
+<p>After that came the Democratic Spaces Barometer project (or just &ldquo;DemSpaces&rdquo;), which was a quantitative part of the larger Closing Spaces Barometer project by the International Republican Institute (IRI). Matching the framework of six spaces essential to democratic governance that IRI had already developed, we provided forecasts of the risk of large positive or negative changes on six V-Dem indices over a two-year window. (Here are links to the <a href="https://v-dem.net/demspace">dashboard</a> and <a href="https://github.com/vdeminstitute/demspaces/blob/main/docs/IRI_DArch_Final_Report_2020-03-30.pdf">technical report</a>.)<sup id="fnref:2"><a href="#fn:2" class="footnote-ref" role="doc-noteref">2</a></sup></p>
+<p>Unlike PART, DemSpaces included funding for several annual forecast updates. We had already done conventional out-of-sample backtesting to estimate our expected forecast accuracy. But when we did the first forecast update, a year after the initial development work and naturally using the newest version of V-Dem, we realized that some of V-Dem&rsquo;s historical data are revised in subsequent versions. This lowers the accuracy of our forecasts, because both what we are trying to predict and what we are trying to predict it with shift with each new V-Dem version. Most of these shifts are tiny, but (a) some are not, and (b) we were using binary outcomes and classification models, so even a small shift close to a threshold can push a case to the other side. Here is <a href="https://github.com/vdeminstitute/demspaces/blob/main/2021-update/DemocraticSpaces2021.pdf">a note</a> I wrote when this first became apparent.</p>
+<p>There were two more updates, in 2022 and 2023, focused mainly on refreshing the forecasts rather than changing the underlying methods. That left us with this: we know V-Dem&rsquo;s historical data are revised between versions, and we know the revisions hurt our forecast accuracy. Can we do something about it?</p>
+<h2 id="the-middle">The Middle</h2>
+<p>Fast forward to the winter of 2025–2026. The folks at the <a href="https://sites.nd.edu/aim3d/">AIM3D Lab</a> at the University of Notre Dame invited us (Rick and me) to talk about the forecasting work we had done on DemSpaces and PART at MPSA in Chicago (<a href="https://docs.google.com/presentation/d/14MaCStP29Mz54hLqYliziSYqD9Olp-d_2UbIM0juntQ/edit?usp=sharing">slides</a>). Since it had now been almost 3 years since the last DemSpaces forecast update, we had the data to score them all, and the presentation focused on the forecast evaluation and how we thought the data revisions were the reason our original OOS-backtesting-derived accuracy expectations turned out much lower in practice.</p>
+<p>Right after MPSA I went out to Notre Dame to talk about the same project. The presentation there (<a href="https://docs.google.com/presentation/d/18PCaDDafmGclrbpkNYYpFLXfTvl164Pjobybuf7U7io/edit?usp=sharing">slides</a>):</p>
+<ul>
+<li>Had a framing for why forecasting democracy is interesting and useful (unlike our MPSA paper and presentation, which had no framing whatsoever 😅).</li>
+<li>Dug a bit more into how extensive the data revisions are.</li>
+<li>Included some of the interpretation stuff I had done for DemSpaces.</li>
+</ul>
+<p>More importantly though, it also included a forward-looking discussion of what Rick and I had discussed back in the DemSpaces days in the context of the data revisions problem.</p>
+<p>Chief among those was moving from binary or categorical outcome variables and classification models (like &ldquo;What is the probability that country <em>c</em>&rsquo;s EDI (V-Dem&rsquo;s Electoral Democracy Index, or polyarchy) will increase by more than 0.05 two years from now?&rdquo;) to modeling levels or changes directly (&ldquo;Where will EDI for country <em>c</em> be in two years?&rdquo;), where, if you do forecasts that include some uncertainty measure, you can also try to back out the extreme event probability anyway. We thought at the time that this would be less sensitive to data revisions than using threshold-dependent binary (categorical) variables.</p>
+<p>The next deadline after that (DDD; deadline-driven development) was the <a href="https://sites.nd.edu/aim3d/knowledge-network/aim4d-conference/">AIM4D conference</a> at Notre Dame in October. Which:</p>
+<blockquote>
+<p>[&hellip;] explores the fundamental dynamics of democratic development and decline, asking how artificial intelligence (AI) can be used to model, forecast, and explain these processes across political systems and historical contexts.</p>
+</blockquote>
+<p>Crunch time. Three more people joined the effort, Danny Hill at the University of Georgia (USA), <a href="https://se.linkedin.com/in/marina-nord">Marina Nord</a> at the V-Dem Institute in Sweden, and <a href="https://mariusradean.org">Marius Radean</a> at the University of Essex (UK), and we are now a team of five looking for a better name than &ldquo;Gang of Five&rdquo; that I&rsquo;m using in my personal notes.</p>
+<p>Modeling-wise, we ended up with quantile regression based on gradient boosted trees (xgboost), targeting EDI two-years from now. Various why?&rsquo;s:</p>
+<ul>
+<li>Gradient-boosted trees, because for tabular data of this size they usually predict better than hand-specified regression models. They capture nonlinearities and interactions without us having to specify them.</li>
+<li>Quantile regression as a way to get not just point forecasts, but a forecast density. This works by estimating quantiles rather than fitting a parametric density.</li>
+<li>EDI because it&rsquo;s one of the top-level indices and the simplest answers to &ldquo;How democratic (autocratic) is this country?&rdquo;. One thing we found is that the extent of data revisions seems to differ across indicators and indices.<sup id="fnref:3"><a href="#fn:3" class="footnote-ref" role="doc-noteref">3</a></sup> Through a fortunate accident, it is less pronounced for the Electoral Democracy Index (EDI) than for the mid-level indices we had used in DemSpaces.</li>
+<li>Two years ahead because a one-year forecast is partly a nowcast: by the time new V-Dem data come out in spring, a quarter of the target year has passed.</li>
+</ul>
+<p>The cool thing about this kind of setup in general, by which I mean a model that gives you a predictive density, is that we can back out extreme event probabilities after the fact. So we can still answer &ldquo;What is the probability that country <em>c</em>&rsquo;s EDI will increase by more than 0.05 two years from now?&rdquo;, but other questions as well. We can also feed it into the Episodes of Regime Transformation (ERT) framework (<a href="https://www.v-dem.net/data/ert-dataset/">website</a>), which has a method for measuring slow-burn transformations where a country autocratizes or democratizes with small changes over a longer period of time without a sudden or dramatic event like a coup d&rsquo;etat.<sup id="fnref:4"><a href="#fn:4" class="footnote-ref" role="doc-noteref">4</a></sup></p>
+<h2 id="the-end-so-far">The End (so far)</h2>
+<p>We are still working on this, so it&rsquo;s not quite the end yet, but we&rsquo;ve done enough to see the general shape. That general shape was the focus of my <a href="https://docs.google.com/presentation/d/15J_VZvz37ZcKb8QfcEnP1dcSinp_pfXseV8I78yDEBg/edit?usp=sharing">presentation at AIM4D</a>.</p>
+<h3 id="data-revisions">Data revisions</h3>
+<p>On data revisions, we changed how we evaluate forecasts, but we haven&rsquo;t found a way to protect the forecasts themselves.</p>
+<p><strong>An evaluation setup that includes revisions.</strong> One change we made is in how we do out-of-sample testing. The conventional way to do backcasting looks like this:</p>
+<figure><img src="/img/2026/conventional-backcast-design.svg"
+    alt="Timeline diagram of a conventional backcast, with years 2016 to 2027 along the top. Every row is the latest release, v16. Each evaluation row cuts v16 off at an origin year, from 2023 down to 2017, forecasts two years ahead, and is scored against v16 itself, whose remaining years are shown as a faint held-out segment labelled “held out, but already revised in v16.” A note below says the rows continue, one origin per year, back toward the start of the series. Above them, v16 cut at 2024 can&#39;t be scored until v17. At the top, the operational forecast from v16 points to v18, in a shaded “not yet observed” region after 2025."><figcaption>
+      <p><strong>Conventional backcast.</strong> Make a series of retrospective forecasts by holding out data past some cutoff year.</p>
+    </figcaption>
+</figure>
+
+<p>The conventional way would be to take, say, v16 data, pretend it&rsquo;s early 2018 and 2017 is the latest year we have by cutting off all data after 2017, forecast for 2018&ndash;2019, and score that forecast against the v16 data we actually have for those years; then advance the clock to early 2019, and so on.</p>
+<p>Although it is an out-of-sample test, it doesn&rsquo;t reflect the fact that live forecasts will be scored with future versions of V-Dem. Our 2026–2027 forecasts, for example, are made with v16 data that include 2025 as the latest year, and can&rsquo;t be scored until v18. The conventional backcast captures the &ldquo;out-of-sample&rdquo; part, but not the data revisions that come with subsequent V-Dem versions.</p>
+<p>So instead we replicate the live process with a backtest that also staggers the versions: use v11, which has 2020 as its latest year, to forecast 2021–2022, and score with v13; advance to v12, which has 2021 as its latest year, forecast 2022–2023, and score with v14; and so on. This matches how live forecasts have to be scored, and it builds data revisions into the scoring.</p>
+<figure><img src="/img/2026/staggered-eval-design.svg"
+    alt="Timeline diagram of the staggered evaluation, with years 2016 to 2027 along the top, on the same scale as the conventional backcast figure. Each V-Dem release is drawn as a bar ending at its latest data year, with an arrow pointing two years ahead to the release that scores its forecast. Four evaluation rows are fully scored: v11 by v13, v12 by v14, v13 by v15, and v14 by v16, for 716 country-years. Above them, v15&#39;s forecast can&#39;t be scored until v17. At the top, the operational forecast from v16 points to v18, in a shaded “not yet observed” region after 2025."><figcaption>
+      <p><strong>Staggered evaluation.</strong> Each V-Dem release is a forecast origin, and its two-year-ahead forecast is scored against the release two versions later, the first one that covers the forecast year.</p>
+    </figcaption>
+</figure>
+
+<p>One drawback is that this allows much less backtesting, and a smaller N, than the conventional approach. There are only so many V-Dem versions to go back to, and even fewer for us, because our 2-year windows need pairs of versions two apart, like v14 and v16. And we didn&rsquo;t want to go back before v9, because the data-generating process in V-Dem itself is changing, so the difference between v9 and v10 is not the same as between v15 and v16. Since one of our models draws on V-Dem two versions ago for predictors, this leaves us with 4 origins (v11–v14) across 179 countries for N=716 scored forecasts, whereas with the conventional backcast we could do more than 4 repetitions.</p>
+<p><strong>Revisions lower measured accuracy, but not the model ranking.</strong> We haven&rsquo;t yet run the conventional backtest side by side with ours. What we have checked is scoring the same forecasts against v16 instead of against the release two versions later. Absolute error goes up slightly (RMSE and CRPS by about 0.001), but skill relative to the benchmark barely moves (CRPS skill 7.3% vs 7.2%). Revisions make every model look a little worse, but they don&rsquo;t change which model is better.</p>
+<p><strong>No way yet to make forecasts robust to revisions.</strong> This one is a null result. We haven&rsquo;t found a way to make forecasts more robust to revision noise, and we&rsquo;re not even sure how much of the revisions are noise versus systematic change.</p>
+<p>Macroeconomic forecasting has a similar problem, where people came up with a &ldquo;news or noise&rdquo; framing depending on whether revisions are correlated with the initial or final estimates of some data point; in general it seems to be discussed in that world with the label &ldquo;real-time data&rdquo; (in case you want to dig around). We thought this would be useful for V-Dem revisions, but our initial looks were not helpful.</p>
+<p>We do know that theoretically at least some of it has to be noise; the question is whether any of it is systematic and predictable ahead of time (ideal) or after the fact (still cool). What&rsquo;s driving the historical data revisions in the first place is that each year when new data is added, the measurement models are fit to the <em>entire</em> data and re-estimated. Within this big re-estimation, several different things can then lead to data revisions:</p>
+<ul>
+<li>MCMC sampling variation&mdash;pure noise. Everything is built up using Bayesian measurement and factor models, so there will be some small random sampling variation even if none of the inputs change.</li>
+<li>New coders code new inputs, or coders change values for past inputs. Expert coders can change past values in the surveys, which makes sense since sometimes the significance of an event changes down the road. New coders used to (maybe still do?) have to code some past data as well, and in any case the Bayesian measurement models include coder-level parameters which (I think) can change estimates of previously existing coders as well.</li>
+<li>Measurement model parameter percolation. In general, when a coder codes (changes) input <em>x</em> for country <em>c</em> in year <em>t</em>, that doesn&rsquo;t just impact the value of the indices that use input <em>x</em> for <em>c</em>, <em>t</em>, but it can also change the values for other indicators in other countries and years because some of the measurement model parameters create linkages between these things (this is very hand-wavy, but I think at least parts of this are true).</li>
+</ul>
+<p>Because V-Dem is very transparent and makes anonymized coder-level data available, it is in principle possible to decompose the revision sources a bit more. Separate paper project for &ldquo;maybe / someday&rdquo;, and I&rsquo;m also not sure whether someone has already tried to do this.</p>
+<h3 id="the-forecasts">The forecasts</h3>
+<p><strong>The best point forecast for EDI two years from now is EDI now.</strong> None of our feature-based models meaningfully beat simple carry-forward for the point forecast. EDI in 2027? Whatever EDI was in 2025. We tried two different &ldquo;recent trend&rdquo; transformations for our V-Dem-based features, which include past EDI, and they don&rsquo;t help. Nothing in our feature sets beats the carry-forward point forecast.</p>
+<p><strong>Feature-based models win on forecast densities and tail events.</strong> The benchmark we compare against uses carry-forward for the point forecast, and builds a forecast density from the country&rsquo;s own past 2-year changes, shrunk toward the worldwide pool of 2-year changes. It&rsquo;s a strong benchmark, since it already has carry-forward&rsquo;s point forecast plus country-specific spread. The feature-based models do beat it on the forecast density (90% prediction interval coverage, CRPS) and, measured by AUC-ROC, on the probability of large changes derived from the density ($|\Delta| &gt; 0.05$, a change of more than 0.05 in either direction). AUC-PR points the same way. The features seem to help pin down the tails, the really large 2-year increases or decreases in EDI, which is certainly one of the things we should care about. (The other is large cumulative change over longer periods: slow-burn autocratization or democratization.)</p>
+<p>But the gains are modest: about a 7% improvement in CRPS, and AUC-ROC going from around 0.62 to around 0.70, which is 50–70% more discrimination above random chance (AUC-ROC = 0.5). The forecasts are informative and better than the benchmark, but still quite weak in absolute terms.</p>
+<p>Most of our effort in the near future will go into how to present and explain our forecasts. For example, the width of the forecast densities is not clearly driven by a country&rsquo;s recent history of changes in EDI, so what makes our forecasts for some countries much wider than for others? But, more to come on the forecasts themselves. Soon.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>The V-Dem project provides public data on democracy for all countries in the world, similar to what the Economist Intelligence Unit and Freedom House do. It&rsquo;s the main academic effort in this area, with a more rigorous and transparent methodology: expert surveys, plus a statistical measurement model that turns those surveys into data points for various facets of democracy.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:2">
+<p>That GitHub repo has a bunch of other documents that might be of interest, in the <code>docs/</code> and each <code>yyyy-update/</code> folder.&#160;<a href="#fnref:2" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:3">
+<p>V-Dem uses &ldquo;indicator&rdquo; for the low-level, expert-coded variables and &ldquo;index&rdquo; for the aggregate measures built from them, like EDI.&#160;<a href="#fnref:3" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:4">
+<p>One not-so-cool part is that the quantile estimates, especially the more extreme quantiles, are (1) quite noisy and (2) estimated independently, which means they can sometimes cross in ways that shouldn&rsquo;t be possible. Trying to use a parametric density instead would be interesting, but is also tricky. EDI ranges from close to 0 to near 1, so at the edges the distributions must be asymmetric, and it would be great if for some countries we could with confidence say that democratization or autocratization is more likely, which again implies asymmetric distributions, but now with a different source of asymmetry.&#160;<a href="#fnref:4" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+
+        </content>
+    </article>
+
+        </main>
+        <footer><div class="footer-container">
+    <nav class="footer-nav" aria-label="Footer"><a href="/">Home</a><a href="/work/">Work</a><a href="/research/">Research</a>
+<a href="/blog/" aria-current="true">Blog</a>
+
+        <a href="mailto:adbeger&#43;mireg@gmail.com" rel="me" title="Email">Email</a>
+    </nav>
+    <div class="footer-meta">
+        <span>2026 © Andreas Beger</span>
+        <span>Built with <a href="https://gohugo.io">Hugo</a></span>
+    </div>
+</div>
+
+
+
+
+</footer>
+    </body>
+</html>
