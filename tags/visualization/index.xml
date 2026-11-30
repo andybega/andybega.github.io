@@ -6,8 +6,43 @@
     <description>Recent content in Visualization on Andreas Beger</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Nov 2016 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 19 Dec 2019 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://andybeger.com/tags/visualization/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Presidential rankings</title>
+      <link>https://andybeger.com/blog/presidential-rankings/</link>
+      <pubDate>Thu, 19 Dec 2019 00:00:00 +0000</pubDate>
+      <guid>https://andybeger.com/blog/presidential-rankings/</guid>
+      <description>This is more of a test post. It’s created from an Rmarkdown file that scrapes presidential rankings from Wikipedia for the chart below. Incidentally, I’m updating this from an earlier April version the morning after Trump was impeached back in the US by the House.</description>
+    </item>
+    <item>
+      <title>200 years of democracy charted</title>
+      <link>https://andybeger.com/blog/2018-06-26-200-years-of-democracy/</link>
+      <pubDate>Tue, 26 Jun 2018 00:00:00 +0000</pubDate>
+      <guid>https://andybeger.com/blog/2018-06-26-200-years-of-democracy/</guid>
+      <description>The latest version of the Varieties of Democracy (V-Dem) data, version 8, has historical data back to 1789, in addition to updated data for 2017. The full dataset is massive, but at the top level there are a handful of index variables capturing various facets of &amp;ldquo;democraci-ness&amp;rdquo;. The chart below shows the polyarchy index for all countries from 1789 to 2017. Click to zoom.&#xA;You may notice a clump of new countries in 1900.</description>
+    </item>
+    <item>
+      <title>Dot density map of the 2016 election</title>
+      <link>https://andybeger.com/blog/2018-05-11-us-2016-dot-density/</link>
+      <pubDate>Fri, 11 May 2018 00:00:00 +0000</pubDate>
+      <guid>https://andybeger.com/blog/2018-05-11-us-2016-dot-density/</guid>
+      <description>(Last updated on 2018-06-22 with pointilist version and reference to stochastic rounding.)&#xA;There was a little war of maps after the 2016 election. A thematic map of the election results with states colored red or blue based on where the plurality of votes went, like this one from Politico, visually overstates the Republican vote share. This is even more evident with a map at the county level (example from here), which shows a sea of red containing scattered islands of a blue archipelago.</description>
+    </item>
+    <item>
+      <title>Mapping state leader age</title>
+      <link>https://andybeger.com/blog/2017-12-12-map-leader-age/</link>
+      <pubDate>Tue, 12 Dec 2017 12:00:00 +0000</pubDate>
+      <guid>https://andybeger.com/blog/2017-12-12-map-leader-age/</guid>
+      <description>The map below shows the age of the world&amp;rsquo;s state leaders on 12 December 2017.&#xA;The mean age is around 62 years, ranging from 31.5 year old Sebastian Kurz in Austria&amp;mdash;whose party won the last legislative elections and is in the process of forming a government&amp;mdash;to 91.5 year old President Essebi in Tunisia.&#xA;The data come from the REIGN leader data, which in part builds on and updates the Archigos leader data, a dataset of the leaders of the world&amp;rsquo;s independent states from 1875 on.</description>
+    </item>
+    <item>
+      <title>Local elections in Estonia</title>
+      <link>https://andybeger.com/blog/2017-11-28-estonia-2017-local-elections/</link>
+      <pubDate>Tue, 28 Nov 2017 00:00:00 +0000</pubDate>
+      <guid>https://andybeger.com/blog/2017-11-28-estonia-2017-local-elections/</guid>
+      <description>About a month ago, on October 15th, Estonia held local elections for 79 municipalities. Insofar as they take place around the midpoint between national elections&amp;ndash;the next are in 2019&amp;ndash;the local elections are somewhat of a bellwether, like the US mid-term elections are. Accordingly a lot of the coverage in Estonia has focused on national-level results for the five major parties.&#xA;For anyone outside of Estonia, it is 2017 and the burning question of course is how well the local right-wing populists did.</description>
+    </item>
     <item>
       <title>Support for the creation of an EU Army</title>
       <link>https://andybeger.com/blog/eu-army/</link>
@@ -23,11 +58,53 @@
       <description>&lt;p&gt;A while ago I &lt;!-- raw HTML omitted --&gt;wrote a post&lt;!-- raw HTML omitted --&gt; about how the patterns by which data for cross-national datasets observed over multiple periods, e.g. with country-year or country-month observations, vary is important for modeling and prediction. Here is another way to visualize why this is the case using 3-d surface plots made with &lt;!-- raw HTML omitted --&gt;Plotly&lt;!-- raw HTML omitted --&gt;.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://andybeger.com/img/2016/gdp-logged.png&#34;&gt;&lt;img src=&#34;https://andybeger.com/img/2016/gdp-logged.png&#34; alt=&#34;3d surface plot of logged GDP per capita&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;The plot shows logged GDP per capita for &amp;gt;150 countries from 1995 to 2013. This is about the time period we cover in our data for &lt;!-- raw HTML omitted --&gt;forecasting irregular leadership changes&lt;!-- raw HTML omitted --&gt;. Countries are sorted by GDP for the last year with data, which is why the near edge of the plot is smoother than the far end. It&amp;rsquo;s obvious that there are some changes within countries and at rates that differ from other countries, but still most of the variation is between countries.&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Archigos leader turnovers by regime</title>
+      <link>https://andybeger.com/blog/2015-01-14-archigos-leader-turnovers-by-regime/</link>
+      <pubDate>Wed, 14 Jan 2015 00:00:00 +0000</pubDate>
+      <guid>https://andybeger.com/blog/2015-01-14-archigos-leader-turnovers-by-regime/</guid>
+      <description>This post is about the Archigos data, which you can find here.&#xA;Political scientists, and maybe historians as well, are familiar with coups, rebellions, and mass protests as distinct phenomena that lead to the fall of regimes occasionally. Another way to view these events is from the perspective of state leaders, and how these events affect transitions between political leaders. Selectorate theory does this by considering the sets of people within a regime that a leader must rely on to remain in power, and how their relative sizes shape behavior.</description>
+    </item>
+    <item>
+      <title>Baby steps with R Shiny</title>
+      <link>https://andybeger.com/blog/2014-09-19-baby-steps-with-r-shiny/</link>
+      <pubDate>Fri, 19 Sep 2014 00:00:00 +0000</pubDate>
+      <guid>https://andybeger.com/blog/2014-09-19-baby-steps-with-r-shiny/</guid>
+      <description>Shiny is a web application framework that lets you create interactive websites representing R data visualization and analysis. The gallery has some nice examples, and it looks like a great way to make R more accessible without having to know things like JavaScript or d3. I&amp;rsquo;ve been in trying my hand at it and it seems like a great way to visualize the models underlying the forecasts I work on in Ward Lab as well as the event data on which they are in part based.</description>
+    </item>
+    <item>
+      <title>Defense doublethink</title>
+      <link>https://andybeger.com/blog/2013-12-24-defense-doublethink/</link>
+      <pubDate>Tue, 24 Dec 2013 00:00:00 +0000</pubDate>
+      <guid>https://andybeger.com/blog/2013-12-24-defense-doublethink/</guid>
+      <description>If you had to take a look at the chart below, what would you say about the overall trend in US defense spending? There&amp;rsquo;s a bump fairly early on for World War 2, but otherwise it seems to generally increase over time. I&amp;rsquo;m actually surprised to see that we spend more, in terms of constant US dollars, today than we did at the height of the Korean War, and in fact at any point in US history save World War 2.</description>
+    </item>
+    <item>
       <title>Quick background maps in R</title>
       <link>https://andybeger.com/blog/2013-09-30-map-now/</link>
       <pubDate>Mon, 30 Sep 2013 00:00:00 +0000</pubDate>
       <guid>https://andybeger.com/blog/2013-09-30-map-now/</guid>
       <description>Sometimes, for whatever reason, you want to plot something fast. Last week I had some coordinates associated with event data that I was hoping were all from Egypt. But the coordinates were for locations that are only indirectly associated with the events I had, so I wanted to do a quick plot to check. The ggmap package in R makes that pretty easy.&#xA;First, some libraries we will need, and the coordinates.</description>
+    </item>
+    <item>
+      <title>Plot of Duke grade inflation</title>
+      <link>https://andybeger.com/blog/2013-05-08-plot-of-duke-grade-inflation/</link>
+      <pubDate>Wed, 08 May 2013 00:00:00 +0000</pubDate>
+      <guid>https://andybeger.com/blog/2013-05-08-plot-of-duke-grade-inflation/</guid>
+      <description>Someone sent around a link this morning to data on grade inflation at Duke, which shows a table of average GPAs for undergraduates from 1932 on. Looking at the table you can sort of get a sense of when GPA&amp;rsquo;s really started increasing (the &amp;rsquo;60s), but it would be nicer to just plot them:&#xA;Or to plot the year over year change in average GPA, with some missing values interpolated:</description>
+    </item>
+    <item>
+      <title>Scale and north arrow for maps in R</title>
+      <link>https://andybeger.com/blog/2012-08-25-scale-and-north-arrow-for-maps-in-r/</link>
+      <pubDate>Sat, 25 Aug 2012 00:00:00 +0000</pubDate>
+      <guid>https://andybeger.com/blog/2012-08-25-scale-and-north-arrow-for-maps-in-r/</guid>
+      <description>A few months ago I produced some thematic maps of Bosnia (paper) using maptools and other packages in R, but I didn&amp;rsquo;t include scales or a north arrow. It sounds simple and sp has functions for doing those things, but I couldn&amp;rsquo;t get it to work well with my maps. Here is a basic map of Bosnia&amp;rsquo;s pre-war municipalities:&#xA;library(maptools) plot(bosnia) The function map.scale() from the maps package adds a scale.</description>
+    </item>
+    <item>
+      <title>Bosnia 1991 municipalities</title>
+      <link>https://andybeger.com/blog/2011-01-18-bosnia-1991-municipalities/</link>
+      <pubDate>Tue, 18 Jan 2011 00:00:00 +0000</pubDate>
+      <guid>https://andybeger.com/blog/2011-01-18-bosnia-1991-municipalities/</guid>
+      <description>Figure 1:Bosnia with 1995 municipalities&#xA;This dates back to work I did in 2008, but some people seem to find it useful:&#xA;At the beginning of the Yugoslav civil wars, Bosnia and Herzegovina (BiH) consisted of 109 municipalities. Finding free geographic layers with those municipal boundaries was difficult so I recreated them from National Geophysical Data Center Coastline Extractor, using World Data Bank II. Municipality names and demographic information come from the 1991 Yugoslav census courtesy wikipedia.</description>
     </item>
   </channel>
 </rss>

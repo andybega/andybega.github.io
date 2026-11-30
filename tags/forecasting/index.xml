@@ -6,14 +6,63 @@
     <description>Recent content in Forecasting on Andreas Beger</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 23 May 2014 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://andybeger.com/tags/forecasting/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Forecasting democracy, three talks later</title>
+      <link>https://andybeger.com/blog/2026-11-23-democracy-forecasts/</link>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://andybeger.com/blog/2026-11-23-democracy-forecasts/</guid>
+      <description>How our V-Dem democracy forecasting project changed across three talks this year, and what we learned about forecasting when the historical data keeps getting revised.</description>
+    </item>
+    <item>
+      <title>Coup forecasts for 2017</title>
+      <link>https://andybeger.com/blog/coup-forecasts-for-2017/</link>
+      <pubDate>Fri, 10 Feb 2017 00:00:00 +0000</pubDate>
+      <guid>https://andybeger.com/blog/coup-forecasts-for-2017/</guid>
+      <description>Forecasts Models and accuracy Accuracy Data Covariates Coups Missing data Why did we not include…? Parting thoughts This posts provides some background for the coup forecasts article Mike Ward and I published in the Washington Posts’ Monkey Cage.&#xA;Coup attempts, even if they fail, as the events in Turkey since July 2016 have shown, can have a major impact on a country. And, as some of the reactions to the Turkey coup attempt have reiterated, they often seem to come as a surprise.</description>
+    </item>
+    <item>
+      <title>When forecasting goes wrong (maybe): Yemen</title>
+      <link>https://andybeger.com/blog/2015-09-24-when-forecasting-goes-wrong-maybe-yemen/</link>
+      <pubDate>Thu, 24 Sep 2015 00:00:00 +0000</pubDate>
+      <guid>https://andybeger.com/blog/2015-09-24-when-forecasting-goes-wrong-maybe-yemen/</guid>
+      <description>&lt;p&gt;&lt;em&gt;From the &lt;!-- raw HTML omitted --&gt;Ward Lab blog&lt;!-- raw HTML omitted --&gt; a few weeks ago:&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;Over the past few months we have worked on regularly updating our irregular leadership change models and forecasts in order to provide monthly 6-month ahead forecasts of the probability of irregular leadership change in a large number of countries&amp;ndash;but excluding the US&amp;ndash;worldwide. Part of that effort has been the occasional glance back at our previous predictions, and particularly more in-depth examinations for notable cases that we missed or got right, to see whether we can improve our modeling as a result. This note is one of these glances back: a postmortem of our Yemen predictions for the first half of 2015.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Precision-recall curves</title>
+      <link>https://andybeger.com/blog/2015-03-16-precision-recall-curves/</link>
+      <pubDate>Mon, 16 Mar 2015 00:00:00 +0000</pubDate>
+      <guid>https://andybeger.com/blog/2015-03-16-precision-recall-curves/</guid>
+      <description>Update 2016-06: there&amp;rsquo;s a PDF of this now, at http://ssrn.com/abstract=2765419&#xA;ROC curves are a fairly standard way to evaluate model fit with binary outcomes, like (civil) war onset. I would be willing to bet that most if not all quantitative political scientists know what they are and how to construct one. Unlike simpler fit statistics like accuracy or percentage reduction in error (PRE), they do not depend on the particular threshold value used to divide probabilistic predictions into binary predictions, and thus give a better sense of the tradeoff between true and false positives inherent in any probabilistic model.</description>
+    </item>
+    <item>
+      <title>The right kind of variance</title>
+      <link>https://andybeger.com/blog/2014-10-06-the-right-kind-of-variance/</link>
+      <pubDate>Mon, 06 Oct 2014 15:52:56 +0300</pubDate>
+      <guid>https://andybeger.com/blog/2014-10-06-the-right-kind-of-variance/</guid>
+      <description>or, How I learned to stop worrying and love event data. (This post first appeared on Predictive Heuristics)&#xA;Nobody in their right mind would think that the chances of civil war in Denmark and Mauritania are the same. One is a well-established democracy with a GDP of $38,000 per person and which ranks in the top 10 by Human Development Index (HDI), while the other is a fledgling republic in which the current President gained power through a military coup, with a GDP of $2,000 per person and near the bottom of the HDI rankings.</description>
+    </item>
+    <item>
+      <title>Modeling and predicting IEDs</title>
+      <link>https://andybeger.com/blog/2014-08-08-modeling-and-predicting-ieds/</link>
+      <pubDate>Fri, 08 Aug 2014 00:00:00 +0000</pubDate>
+      <guid>https://andybeger.com/blog/2014-08-08-modeling-and-predicting-ieds/</guid>
+      <description>This first appeared on Predictive Heuristics, my employer&amp;rsquo;s blog.&#xA;Improvised explosive devices, or IEDs, were extensively used during the US wars in Iraq and Afghanistan, causing half of all US and coalition casualties despite increasingly sophisticated countermeasures. Although both of these wars have come to a close, it is unlikely that the threat of IEDs will disappear. If anything, their success implies that US and European forces are more likely to face them in similar future conflicts.</description>
+    </item>
     <item>
       <title>The Thailand coup and some recent forecasting work</title>
       <link>https://andybeger.com/blog/2014-05-23-the-thailand-coup-and-some-recent-forecasting-work/</link>
       <pubDate>Fri, 23 May 2014 00:00:00 +0000</pubDate>
       <guid>https://andybeger.com/blog/2014-05-23-the-thailand-coup-and-some-recent-forecasting-work/</guid>
       <description>I blogged earlier at Predictive Heuristics about the Thailand coup and some forecasting work I&amp;rsquo;ve recently been part of:&#xA;This morning (East Coast time), the Thai military staged a coup against the caretaker government that had been in power for the past several weeks, after months of protests and political turmoil directed at the government of Yingluck Shinawatra, who herself had been ordered to resign on 7 May by the judiciary.</description>
+    </item>
+    <item>
+      <title>Taking over the world</title>
+      <link>https://andybeger.com/blog/2013-10-18-taking-over-the-world/</link>
+      <pubDate>Fri, 18 Oct 2013 00:00:00 +0000</pubDate>
+      <guid>https://andybeger.com/blog/2013-10-18-taking-over-the-world/</guid>
+      <description>I work as a Postdoctoral Fellow in the Ward Lab here at Duke University. The Lab currently consists of Mike Ward, me, and a group of very smart graduate students. There are a lot of exciting projects within the lab, like ICEWS and other work for the US government, but also a broader set of projects by our lab members. One of the things we wanted to do this semester is to publicize this work a little bit more, and to this end we&amp;rsquo;re taking a new blog live today: Predictive Heuristics.</description>
     </item>
   </channel>
 </rss>

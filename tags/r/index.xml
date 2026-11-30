@@ -6,8 +6,29 @@
     <description>Recent content in R on Andreas Beger</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 19 Sep 2014 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 14 May 2020 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://andybeger.com/tags/r/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Moving from Jekyll to blogdown</title>
+      <link>https://andybeger.com/blog/moving-from-jekyll-to-blogdown/</link>
+      <pubDate>Thu, 14 May 2020 00:00:00 +0000</pubDate>
+      <guid>https://andybeger.com/blog/moving-from-jekyll-to-blogdown/</guid>
+      <description>Given the rate at which I&amp;rsquo;m posting new content these days&amp;ndash;3 posts in 2017, 2 in 2018, 1 in 2019&amp;ndash;my blog appears to slowly be becoming a blog about moving from one blogging engine to another.&#xA;Behind the scenes, at some point in early 2019 (it&amp;rsquo;s hard to tell), I started moving the site from Jekyll to R&amp;rsquo;s blogdown, which uses the Hugo static site generator.&#xA;Why?&#xA;Reason number 1, which spurred this whole transition idea, is that GitHub keeps alerting me to security vulnerabilities in the blog dependencies, a lot of which are related to the theme I was using.</description>
+    </item>
+    <item>
+      <title>Presidential rankings</title>
+      <link>https://andybeger.com/blog/presidential-rankings/</link>
+      <pubDate>Thu, 19 Dec 2019 00:00:00 +0000</pubDate>
+      <guid>https://andybeger.com/blog/presidential-rankings/</guid>
+      <description>This is more of a test post. It’s created from an Rmarkdown file that scrapes presidential rankings from Wikipedia for the chart below. Incidentally, I’m updating this from an earlier April version the morning after Trump was impeached back in the US by the House.</description>
+    </item>
+    <item>
+      <title>Building rgdal from source</title>
+      <link>https://andybeger.com/blog/2014-10-15-building-rgdal-from-source/</link>
+      <pubDate>Wed, 15 Oct 2014 00:00:00 +0000</pubDate>
+      <guid>https://andybeger.com/blog/2014-10-15-building-rgdal-from-source/</guid>
+      <description>&lt;p&gt;My limited knowledge of what happens in Terminal, and thus by extension shell, is mostly driven by PostgreSQL/PostGID/rgdal/RPostgreSQL install errors. In the latest variant of this, &lt;code&gt;rgdal&lt;/code&gt; throws the following error when attempting to build from source:&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Baby steps with R Shiny</title>
       <link>https://andybeger.com/blog/2014-09-19-baby-steps-with-r-shiny/</link>
@@ -21,6 +42,13 @@
       <pubDate>Sat, 29 Mar 2014 00:00:00 +0000</pubDate>
       <guid>https://andybeger.com/blog/2014-03-29-associating-points-with-polygons-in-r/</guid>
       <description>Some time ago I posted on how to find geographic coordinates given a list of village or city names in R. Somebody emailed me about how to do the reverse: the person had a list of villages in France along with the population in 2010, and wanted to find which administrative unit each village was located in. The problem boils down to associating points, the village coordinates, with polygons, the administrative division which they are a part of.</description>
+    </item>
+    <item>
+      <title>Quick lookup for country codes</title>
+      <link>https://andybeger.com/blog/2014-01-29-quick-lookup-for-country-codes/</link>
+      <pubDate>Wed, 29 Jan 2014 02:48:21 +0200</pubDate>
+      <guid>https://andybeger.com/blog/2014-01-29-quick-lookup-for-country-codes/</guid>
+      <description>Update on 2017-11-01: In the meantime I&amp;rsquo;ve written a minimal R package with the COW and GW state lists and a rudimentary search helper function at https://github.com/andybega/states.&#xA;After more than half a decade at this, it has finally dawned upon me that instead of downloading the Correlates of War state system membership table, or the Gleditsch and Ward refinement of it, every time I wonder what country &amp;ldquo;338&amp;rdquo; is, it might be easier to upload them to Google:</description>
     </item>
     <item>
       <title>Code for blank state panel data</title>
@@ -49,6 +77,13 @@
       <pubDate>Thu, 19 Sep 2013 00:00:00 +0000</pubDate>
       <guid>https://andybeger.com/blog/2013-09-19-database-adventures/</guid>
       <description>Recently I&amp;rsquo;ve set up both a PostgreSQL and MySQL server to host databases related to some of our projects in the Ward Lab. I should note that I have no idea what I&amp;rsquo;m doing, and this is the first time I&amp;rsquo;ve dealt with databases and how to get them working. It&amp;rsquo;s been a very humbling experience, although in the end, we now have two different databases that can be accessed remotely from a laptop through R or other tools like Quantum GIS:</description>
+    </item>
+    <item>
+      <title>Finding coordinates for cities, etc. with R</title>
+      <link>https://andybeger.com/blog/2013-08-06-finding-coordinates-for-cities-etc-with-r/</link>
+      <pubDate>Tue, 06 Aug 2013 00:00:00 +0000</pubDate>
+      <guid>https://andybeger.com/blog/2013-08-06-finding-coordinates-for-cities-etc-with-r/</guid>
+      <description>The problem: you have data that includes the name of a village or city in which something happened, but not coordinates for that village or city. This seems to be a pretty common problem, or at least I&amp;rsquo;ve come across it a few times.&#xA;The (or a) solution is to look up the city names with the GeoNames database. Their website has a search feature and with that it&amp;rsquo;s pretty easy to figure out the coordinates for a city or village name.</description>
     </item>
     <item>
       <title>Plot of Duke grade inflation</title>

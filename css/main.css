@@ -316,6 +316,20 @@ figure {
   margin: 1em 0 1em 0;
 }
 
+/* Feed link, sitting on its own line above the Posts heading on the blog
+   index. As the first child its top margin is already zeroed, so the
+   heading below supplies the gap -- tighter than a heading's usual
+   3.25rem, since this is a one-line preamble rather than a section. */
+.feed-line {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.feed-line + h2 {
+  margin-top: 1.5rem;
+}
+
+
 /* Home page portrait, sized to the text grid at five lines square.
    Square corners are the img default; stated here so the intent is
    explicit. The border keeps the pale top-left corner of the photo from

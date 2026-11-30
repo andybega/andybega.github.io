@@ -6,8 +6,22 @@
     <description>Recent content in Event Data on Andreas Beger</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 08 Apr 2015 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 21 May 2024 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://andybeger.com/tags/event-data/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>POLECAT Event Data</title>
+      <link>https://andybeger.com/blog/2024-05-21-polecat-event-data/</link>
+      <pubDate>Tue, 21 May 2024 00:00:00 +0000</pubDate>
+      <guid>https://andybeger.com/blog/2024-05-21-polecat-event-data/</guid>
+      <description>This page is about the POLECAT political event data.1&#xA;Resources POLECAT Dataverse: this is where the data are.&#xA;PLOVER (GitHub): PLOVER is the ontology/codebook that describes what kinds of events are in POLECAT, e.g. what the possible event types are and mean, contexts, event modes, etc.&#xA;PLOVER and POLECAT: A New Political Event Ontology and Dataset (OSF): this is a data paper that discusses the PLOVER ontology and POLECAT data.</description>
+    </item>
+    <item>
+      <title>3d surface plots of GDP vs. event data</title>
+      <link>https://andybeger.com/blog/3d-surface-plots/</link>
+      <pubDate>Thu, 03 Mar 2016 00:00:00 +0000</pubDate>
+      <guid>https://andybeger.com/blog/3d-surface-plots/</guid>
+      <description>&lt;p&gt;A while ago I &lt;!-- raw HTML omitted --&gt;wrote a post&lt;!-- raw HTML omitted --&gt; about how the patterns by which data for cross-national datasets observed over multiple periods, e.g. with country-year or country-month observations, vary is important for modeling and prediction. Here is another way to visualize why this is the case using 3-d surface plots made with &lt;!-- raw HTML omitted --&gt;Plotly&lt;!-- raw HTML omitted --&gt;.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://andybeger.com/img/2016/gdp-logged.png&#34;&gt;&lt;img src=&#34;https://andybeger.com/img/2016/gdp-logged.png&#34; alt=&#34;3d surface plot of logged GDP per capita&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;The plot shows logged GDP per capita for &amp;gt;150 countries from 1995 to 2013. This is about the time period we cover in our data for &lt;!-- raw HTML omitted --&gt;forecasting irregular leadership changes&lt;!-- raw HTML omitted --&gt;. Countries are sorted by GDP for the last year with data, which is why the near edge of the plot is smoother than the far end. It&amp;rsquo;s obvious that there are some changes within countries and at rates that differ from other countries, but still most of the variation is between countries.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>A quick look at the public ICEWS data</title>
       <link>https://andybeger.com/blog/2015-04-08-public-icews-data/</link>
@@ -21,6 +35,34 @@
       <pubDate>Mon, 06 Oct 2014 15:52:56 +0300</pubDate>
       <guid>https://andybeger.com/blog/2014-10-06-the-right-kind-of-variance/</guid>
       <description>or, How I learned to stop worrying and love event data. (This post first appeared on Predictive Heuristics)&#xA;Nobody in their right mind would think that the chances of civil war in Denmark and Mauritania are the same. One is a well-established democracy with a GDP of $38,000 per person and which ranks in the top 10 by Human Development Index (HDI), while the other is a fledgling republic in which the current President gained power through a military coup, with a GDP of $2,000 per person and near the bottom of the HDI rankings.</description>
+    </item>
+    <item>
+      <title>Taking over the world</title>
+      <link>https://andybeger.com/blog/2013-10-18-taking-over-the-world/</link>
+      <pubDate>Fri, 18 Oct 2013 00:00:00 +0000</pubDate>
+      <guid>https://andybeger.com/blog/2013-10-18-taking-over-the-world/</guid>
+      <description>I work as a Postdoctoral Fellow in the Ward Lab here at Duke University. The Lab currently consists of Mike Ward, me, and a group of very smart graduate students. There are a lot of exciting projects within the lab, like ICEWS and other work for the US government, but also a broader set of projects by our lab members. One of the things we wanted to do this semester is to publicize this work a little bit more, and to this end we&amp;rsquo;re taking a new blog live today: Predictive Heuristics.</description>
+    </item>
+    <item>
+      <title>What&#39;s in a SIGACT</title>
+      <link>https://andybeger.com/blog/2013-06-05-whats-in-a-sigact/</link>
+      <pubDate>Wed, 05 Jun 2013 00:00:00 +0000</pubDate>
+      <guid>https://andybeger.com/blog/2013-06-05-whats-in-a-sigact/</guid>
+      <description>I&amp;rsquo;ve been working with SIGACT data (military significant activities reports) all day as part of a research project. When you are dealing with thousands of them, it is easy to trivialize and forget the amount of human suffering encapsulated in each event (and those we don&amp;rsquo;t hear about).&#xA;Yesterday, in Afghanistan, 2nd Lieutenant Justin Sisson was among the dead in a suicide bombing that killed another NATO soldier and 9 children.</description>
+    </item>
+    <item>
+      <title>Random walk negative binomial model for persistent count series.</title>
+      <link>https://andybeger.com/blog/2012-10-29-random-walk-negative-binomial-model-for-persistent-count-series/</link>
+      <pubDate>Mon, 29 Oct 2012 22:07:55 +0200</pubDate>
+      <guid>https://andybeger.com/blog/2012-10-29-random-walk-negative-binomial-model-for-persistent-count-series/</guid>
+      <description>Will Moore, Kentaro Fukumoto, and I have been working on a random walk negative binomial model for time-series of counts, based on earlier work by Kentaro on a negative binomial integrated (NB I(1)) model. We just presented a related poster in which we look at monthly civilian deaths in Iraq at Peace Science in Savannah, Georgia. Here is the actual pdf poster (it&amp;rsquo;s a big file, be warned), but the basic point is that ARIMA or classical count-models are not a good way to deal with time-series of counts, like monthly deaths in a conflict, and that we have a tested model for non-stationary counts that has some attractive features.</description>
+    </item>
+    <item>
+      <title>Coding provinces for the Iraq Body Count data</title>
+      <link>https://andybeger.com/blog/2012-03-21-coding-provinces-for-the-iraq-body-count-data/</link>
+      <pubDate>Wed, 21 Mar 2012 00:00:00 +0000</pubDate>
+      <guid>https://andybeger.com/blog/2012-03-21-coding-provinces-for-the-iraq-body-count-data/</guid>
+      <description>The Iraq Body Count project collects reports of civilian deaths, and makes their event data publicly available. Each event gives the date, location, description and civilian deaths associated with an incident. Looking at a few examples [1, 2, 3], you can see that while the data values for the date and deaths are straightforward, the place values get a little bit complicated. I&amp;rsquo;m looking for the province in which incidents occurred, so the challenge is to associate each place value with a province.</description>
     </item>
   </channel>
 </rss>

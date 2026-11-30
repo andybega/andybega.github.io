@@ -6,14 +6,56 @@
     <description>Recent content in Code on Andreas Beger</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 06 Aug 2013 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 14 May 2020 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://andybeger.com/tags/code/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Finding coordinates for cities, etc. with R</title>
-      <link>https://andybeger.com/blog/2013-08-06-finding-coordinates-for-cities-etc-with-r/</link>
-      <pubDate>Tue, 06 Aug 2013 00:00:00 +0000</pubDate>
-      <guid>https://andybeger.com/blog/2013-08-06-finding-coordinates-for-cities-etc-with-r/</guid>
-      <description>The problem: you have data that includes the name of a village or city in which something happened, but not coordinates for that village or city. This seems to be a pretty common problem, or at least I&amp;rsquo;ve come across it a few times.&#xA;The (or a) solution is to look up the city names with the GeoNames database. Their website has a search feature and with that it&amp;rsquo;s pretty easy to figure out the coordinates for a city or village name.</description>
+      <title>Moving from Jekyll to blogdown</title>
+      <link>https://andybeger.com/blog/moving-from-jekyll-to-blogdown/</link>
+      <pubDate>Thu, 14 May 2020 00:00:00 +0000</pubDate>
+      <guid>https://andybeger.com/blog/moving-from-jekyll-to-blogdown/</guid>
+      <description>Given the rate at which I&amp;rsquo;m posting new content these days&amp;ndash;3 posts in 2017, 2 in 2018, 1 in 2019&amp;ndash;my blog appears to slowly be becoming a blog about moving from one blogging engine to another.&#xA;Behind the scenes, at some point in early 2019 (it&amp;rsquo;s hard to tell), I started moving the site from Jekyll to R&amp;rsquo;s blogdown, which uses the Hugo static site generator.&#xA;Why?&#xA;Reason number 1, which spurred this whole transition idea, is that GitHub keeps alerting me to security vulnerabilities in the blog dependencies, a lot of which are related to the theme I was using.</description>
+    </item>
+    <item>
+      <title>Moving from Wordpress to Jekyll</title>
+      <link>https://andybeger.com/blog/2016-06-20-moving-from-wordpress-to-jekyll/</link>
+      <pubDate>Mon, 20 Jun 2016 00:00:00 +0000</pubDate>
+      <guid>https://andybeger.com/blog/2016-06-20-moving-from-wordpress-to-jekyll/</guid>
+      <description>I moved my home page and blog from Wordpress to Jekyll over the past week, thanks to a small break in regular work. I&amp;rsquo;ve been using Wordpress.com since 2011, when I started blogging. I don&amp;rsquo;t remember what led me back then to choose Wordpress, but overall, I haven&amp;rsquo;t been unhappy with it. It&amp;rsquo;s easy to set up, and at some point it became possible to write posts in Markdown. Comments work out of the box.</description>
+    </item>
+    <item>
+      <title>Building rgdal from source</title>
+      <link>https://andybeger.com/blog/2014-10-15-building-rgdal-from-source/</link>
+      <pubDate>Wed, 15 Oct 2014 00:00:00 +0000</pubDate>
+      <guid>https://andybeger.com/blog/2014-10-15-building-rgdal-from-source/</guid>
+      <description>&lt;p&gt;My limited knowledge of what happens in Terminal, and thus by extension shell, is mostly driven by PostgreSQL/PostGID/rgdal/RPostgreSQL install errors. In the latest variant of this, &lt;code&gt;rgdal&lt;/code&gt; throws the following error when attempting to build from source:&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Time to learn Python</title>
+      <link>https://andybeger.com/blog/2013-11-21-time-to-learn-python/</link>
+      <pubDate>Thu, 21 Nov 2013 00:00:00 +0000</pubDate>
+      <guid>https://andybeger.com/blog/2013-11-21-time-to-learn-python/</guid>
+      <description>Apparently Python is taking over the world (from a post by Tal Yarkoni):&#xA;In 2013, my toolbox looks like this:&#xA;Python for text processing and miscellaneous scripting; Ruby on Rails/JavaScript for web development, except for an occasional date with Django or Flask (Python frameworks); Python (NumPy/SciPy) for numerical computing; Python (Neurosynth, NiPy etc.) for neuroimaging data analysis; Python (NumPy/SciPy/pandas/statsmodels) for statistical analysis; Python (MatPlotLib) for plotting and visualization, except for web-based visualizations (JavaScript/d3.</description>
+    </item>
+    <item>
+      <title>Database adventures</title>
+      <link>https://andybeger.com/blog/2013-09-19-database-adventures/</link>
+      <pubDate>Thu, 19 Sep 2013 00:00:00 +0000</pubDate>
+      <guid>https://andybeger.com/blog/2013-09-19-database-adventures/</guid>
+      <description>Recently I&amp;rsquo;ve set up both a PostgreSQL and MySQL server to host databases related to some of our projects in the Ward Lab. I should note that I have no idea what I&amp;rsquo;m doing, and this is the first time I&amp;rsquo;ve dealt with databases and how to get them working. It&amp;rsquo;s been a very humbling experience, although in the end, we now have two different databases that can be accessed remotely from a laptop through R or other tools like Quantum GIS:</description>
+    </item>
+    <item>
+      <title>Stata do files for country code conversions</title>
+      <link>https://andybeger.com/blog/2013-09-05-stata-do-files-for-country-code-conversions/</link>
+      <pubDate>Thu, 05 Sep 2013 00:00:00 +0000</pubDate>
+      <guid>https://andybeger.com/blog/2013-09-05-stata-do-files-for-country-code-conversions/</guid>
+      <description>Blast from the past, in which I used Stata for things: here are some do files that will convert ISO or string country names/codes to COW country codes.&#xA;Country names to COW [.do] Do-file that creates COW country codes for a dataset that only has country names in it. The file does not take the current year of an observation into account, and does not adjust for state membership (e.g. there was no unified Germany between 1946 and 1989).</description>
+    </item>
+    <item>
+      <title>Running RStudio on Amazon EC2</title>
+      <link>https://andybeger.com/blog/2011-12-20-running-rstudio-on-amazon-ec2/</link>
+      <pubDate>Tue, 20 Dec 2011 00:00:00 +0000</pubDate>
+      <guid>https://andybeger.com/blog/2011-12-20-running-rstudio-on-amazon-ec2/</guid>
+      <description>For the most part I don&amp;rsquo;t do things that are computationally so intensive that I can&amp;rsquo;t run them on my work desktop. There have been a few times however where I ran simulations or bootstrapped models, and now Bayesian models with MCMC, that take a while to run. One solution has been to run things on FSU&amp;rsquo;s high performance computing cluster. It takes a little bit of effort, for someone without a background in computer science or programming like me, and it is inconvenient in several ways.</description>
     </item>
     <item>
       <title>Split Population Logit</title>
@@ -28,6 +70,13 @@
       <pubDate>Sun, 30 Jan 2011 00:00:00 +0000</pubDate>
       <guid>https://andybeger.com/blog/2011-01-30-programming-mle-models-in-stata/</guid>
       <description>Another set of notes from when I was TA for our Advanced Quantitative Methods course with Prof. Matt Golder in 2008. The notes for Programming MLE models in Stata (pdf) walk you through how to recreate your own logit regression command and ado files for Stata, as well as how to use simulations to check your model. Here are also the associated ado and do files.&#xA;The notes are closely based on Maximum Likelihood Estimation with Stata (2006, see full citation in the notes), which is definitely worth it if you are considering writing your own MLE commands in Stata.</description>
+    </item>
+    <item>
+      <title>Stata Basics</title>
+      <link>https://andybeger.com/blog/2011-01-30-stata-basics/</link>
+      <pubDate>Sun, 30 Jan 2011 00:00:00 +0000</pubDate>
+      <guid>https://andybeger.com/blog/2011-01-30-stata-basics/</guid>
+      <description>A couple of lab notes from 2009, when I was TA for our Basic Quantitative Methods course:&#xA;Review of Basic Stata use (pdf) and associated files (zip folder). OLS regression (pdf) and associated files (zip folder). OLS Quantities of Interest (pdf) and associated files (zip folder). Logit Quantities of Interest (pdf) and associated files (zip folder). </description>
     </item>
   </channel>
 </rss>
